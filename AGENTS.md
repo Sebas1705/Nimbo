@@ -45,9 +45,8 @@ wails build                                              # Windows app: build/bi
 - Do not create or push `v*` tags: that publishes a GitHub release and GHCR images. Releases, version bumps, merges, pushes and PRs need the owner's go-ahead.
 - Do not commit `.env`, tokens or passwords, or print them. Secrets come from Doppler (project `nimbo`, config `dev`) or environment variables.
 - Do not log in to Doppler, change GitHub or package settings, or code-sign: owner-only. The installer is unsigned.
-- Do not edit, rebuild over or delete the tracked root `Nimbo.exe` unless asked (branch `origin/chore/untrack-exe-and-docs` proposes untracking it; not merged).
 - Do not touch `.claude/worktrees/` (other sessions' work), or start, stop or delete the owner's containers and volumes without asking.
 - Do not change the MSI upgrade code or component GUIDs in `packaging/nimbo.wxs`: in-place upgrades depend on them.
 
 ## Status of this file
-Written from the repo files at `a6bfc85`. None of the commands above were run while writing it.
+Written from the repo files at `01a8779`. None of the commands above were run while writing it.
